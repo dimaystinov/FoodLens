@@ -1,0 +1,102 @@
+1	Конфеты	1.1	394	0	0.2	98	167990	candies, hard
+2	Яичный тарт	1.7	210	5.5	11.6	20.8	172783	pie, egg custard, commercially prepared
+3	Картофель фри	0.85	312	3.43	14.73	41.44	170698	fast foods, potato, french fried in vegetable oil
+4	Шоколад	0.92	535	7.65	29.66	59.4	167587	candies, milk chocolate
+5	Печенье	0.54	451	5.97	17.91	67.49	172715	cookies, chocolate chip, commercially prepared, regular, lower fat
+6	Попкорн	0.14	387	12.94	4.54	77.78	167959	snacks, popcorn, air-popped
+7	Пудинг	2	130	1.45	3.78	22.6	169608	puddings, vanilla, ready-to-eat
+8	Мороженое	1.55	207	3.5	11	23.6	167575	ice creams, vanilla
+9	Сыр	1	403	22.87	33.31	3.37	173414	cheese, cheddar (includes foods for usda's food distribution program)
+10	Торт	1.42	389	3.48	20.05	52.84	174934	cake, chocolate, commercially prepared with chocolate frosting, in-store bakery
+11	Вино	4	85	0.07	0	2.61	173190	alcoholic beverage, wine, table, red
+12	Молочный коктейль	4	112	3.86	3.03	17.75	170884	milk shakes, thick vanilla
+13	Кофе	4	1	0.12	0.02	0	171890	beverages, coffee, brewed, prepared with tap water
+14	Сок	4	45	0.7	0.2	10.4	169098	orange juice, raw (includes foods for usda's food distribution program)
+15	Молоко	4	61	3.15	3.25	4.8	171265	milk, whole, 3.25% milkfat, with added vitamin d
+16	Чай	4	1	0	0	0.3	173227	beverages, tea, black, brewed, prepared with tap water
+17	Миндаль	0.72	579	21.15	49.93	21.55	170567	nuts, almonds
+18	Красная фасоль	1.35	127	8.67	0.5	22.8	175194	beans, kidney, red, mature seeds, cooked, boiled, without salt
+19	Кешью	0.68	553	18.22	43.85	30.19	170162	nuts, cashew nuts, raw
+20	Сушёная клюква	0.54	308	0.17	1.09	82.8	171723	cranberries, dried, sweetened (includes foods for usda's food distribution program)
+21	Соя	1.25	172	18.21	8.97	8.36	174299	soybeans, mature seeds, cooked, boiled, with salt
+22	Грецкий орех	0.65	654	15.23	65.21	13.71	170187	nuts, walnuts, english
+23	Арахис	0.69	567	25.8	49.24	16.13	172430	peanuts, all types, raw
+24	Яйцо	0.95	196	13.61	14.84	0.83	173423	egg, whole, cooked, fried
+25	Яблоко	1.6	52	0.26	0.17	13.81	171688	apples, raw, with skin (includes foods for usda's food distribution program)
+26	Финики	1.1	277	1.81	0.15	74.97	168191	dates, medjool
+27	Абрикос	1.74	48	1.4	0.39	11.12	171697	apricots, raw
+28	Авокадо	1.32	160	2	14.66	8.53	171705	avocados, raw, all commercial varieties
+29	Банан	1.83	89	1.09	0.33	22.84	173944	bananas, raw
+30	Клубника	1.44	32	0.67	0.3	7.68	167762	strawberries, raw
+31	Вишня	1.15	50	1	0.3	12.18	173954	cherries, sour, red, raw
+32	Черника	0.95	57	0.74	0.33	14.49	171711	blueberries, raw
+33	Малина	0.92	52	1.2	0.65	11.94	167755	raspberries, raw
+34	Манго	1.5	60	0.82	0.38	14.98	169910	mangos, raw
+35	Оливки	1.2	116	0.84	10.9	6.04	169094	olives, ripe, canned (small-extra large)
+36	Персик	1.55	39	0.91	0.25	9.54	169928	peaches, yellow, raw
+37	Лимон	0.74	29	1.1	0.3	9.32	167746	lemons, raw, without peel
+38	Груша	1.68	57	0.36	0.14	15.23	169118	pears, raw
+39	Инжир	1.45	74	0.75	0.3	19.18	173021	figs, raw
+40	Ананас	1.35	50	0.54	0.12	13.12	169124	pineapple, raw, all varieties
+41	Виноград	1.4	69	0.72	0.16	18.1	174683	grapes, red or green (european type, such as thompson seedless), raw
+42	Киви	1.15	61	1.14	0.52	14.66	168153	kiwifruit, green, raw
+43	Дыня	1.66	34	0.84	0.19	8.16	169092	melons, cantaloupe, raw
+44	Апельсин	1.64	47	0.94	0.12	11.75	169097	oranges, raw, all commercial varieties
+45	Арбуз	1.9	30	0.61	0.15	7.55	167765	watermelon, raw
+46	Стейк	1.72	238	26.3	14.3	1.1	174704	beef, loin, top sirloin cap steak, boneless, separable lean and fat, trimmed to 1/8" fat, choice, cooked, grilled
+47	Свинина	1.55	231	23.72	14.35	0	167824	pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, broiled
+48	Курица	1.65	165	31.02	3.57	0	171477	chicken, broilers or fryers, breast, meat only, cooked, roasted
+49	Колбаски	1.62	271	9.41	22.35	8.13	173882	pork sausage, reduced sodium, cooked
+50	Жареное мясо	1.48	260	24.84	13.2	8.99	171475	chicken, broilers or fryers, breast, meat and skin, cooked, fried, batter
+51	Баранина	1.56	225	26.41	12.45	0	172485	lamb, leg, shank half, separable lean and fat, trimmed to 1/4" fat, choice, cooked, roasted
+52	Томатный соус	0.35	50	1.39	1.61	7.43	171192	sauce, pasta, spaghetti/marinara, ready-to-serve
+53	Краб	0.88	83	17.88	0.74	0	174205	crustaceans, crab, blue, cooked, moist heat
+54	Рыба	1.59	206	22.1	12.35	0	175168	fish, salmon, atlantic, farmed, cooked, dry heat
+55	Моллюски	0.9	172	23.8	4.48	7.39	174217	mollusks, mussel, blue, cooked, moist heat
+56	Креветки	1.05	119	22.78	1.7	1.52	171971	crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)
+57	Суп	2.8	24	1.16	0.76	2.97	172909	soup, chicken noodle, canned, prepared with equal volume water
+58	Хлеб	0.43	290	9	4	54.5	174925	bread, white, commercially prepared, toasted
+59	Кукуруза	1.25	96	3.41	1.5	20.98	169999	corn, sweet, yellow, cooked, boiled, drained, without salt
+60	Бургер	2.4	297	16.52	12.01	31.5	170693	fast foods, hamburger; single, regular patty; plain
+61	Пицца	1.1	268	10.36	12.28	29.02	170317	pizza, cheese topping, regular crust, frozen, cooked
+62	Булочка	1.05	310	10.86	6.47	52.04	172793	rolls, dinner, plain, commercially prepared (includes brown-and-serve)
+63	Пельмени	1.52	195	5.26	6.14	29.64	169779	dumpling, potato- or cheese-filled, frozen
+64	Паста	1.29	158	5.8	0.93	30.86	168928	pasta, cooked, unenriched, without added salt
+65	Лапша	1.21	138	4.54	2.07	25.16	168919	noodles, egg, cooked, enriched, with added salt
+66	Рис	1.45	130	2.69	0.28	28.17	169753	rice, white, long-grain, regular, cooked, enriched, with salt
+67	Пирог	1.54	237	1.9	11	34	175011	pie, apple, commercially prepared, enriched flour
+68	Тофу	1.53	144	17.27	8.72	2.78	172475	tofu, raw, firm, prepared with calcium sulfate
+69	Баклажан	1.1	35	0.83	0.23	8.73	169229	eggplant, cooked, boiled, drained, without salt
+70	Картофель	1.55	86	1.71	0.1	20.01	170440	potatoes, boiled, cooked without skin, flesh, without salt
+71	Чеснок	0.63	149	6.36	0.5	33.06	169230	garlic, raw
+72	Цветная капуста	1.08	23	1.84	0.45	4.11	170397	cauliflower, cooked, boiled, drained, without salt
+73	Помидор	1.05	18	0.88	0.2	3.89	170457	tomatoes, red, ripe, raw, year round average
+74	Ламинария	0.72	43	1.68	0.56	9.57	168457	seaweed, kelp, raw
+75	Водоросли	0.48	45	3.03	0.64	9.14	170496	seaweed, wakame, raw
+76	Зелёный лук	0.32	32	1.83	0.19	7.34	170005	onions, spring or scallions (includes tops and bulb), raw
+77	Листовая зелень	0.48	16	1.2	0.2	3.23	169979	cabbage, chinese (pe-tsai), raw
+78	Имбирь	0.64	80	1.82	0.75	17.77	169231	ginger root, raw
+79	Бамия	0.98	33	1.93	0.19	7.45	169260	okra, raw
+80	Салат листовой	0.26	15	1.36	0.15	2.87	169249	lettuce, green leaf, raw
+81	Тыква	1.36	20	0.72	0.07	4.9	168449	pumpkin, cooked, boiled, drained, without salt
+82	Огурец	0.78	15	0.65	0.11	3.63	168409	cucumber, with peel, raw
+83	Дайкон	0.86	18	0.6	0.1	4.1	168451	radishes, oriental, raw
+84	Морковь	1.01	35	0.76	0.18	8.22	170394	carrots, cooked, boiled, drained, without salt
+85	Спаржа	0.83	22	2.4	0.22	4.11	168390	asparagus, cooked, boiled, drained
+86	Побеги бамбука	0.92	27	2.6	0.3	5.2	169210	bamboo shoots, raw
+87	Брокколи	1.03	35	2.38	0.41	7.18	169967	broccoli, cooked, boiled, drained, without salt
+88	Сельдерей	0.63	14	0.69	0.17	2.97	169988	celery, raw
+89	Кинза	0.1	23	2.13	0.52	3.67	169997	coriander (cilantro) leaves, raw
+90	Горошек в стручках	0.7	42	2.8	0.2	7.55	170010	peas, edible-podded, raw
+91	Капуста	0.59	25	1.28	0.1	5.8	169975	cabbage, raw
+92	Ростки бобов	0.51	30	3.04	0.18	5.94	169957	mung beans, mature seeds, sprouted, raw
+93	Лук	0.62	40	1.1	0.1	9.34	170000	onions, raw
+94	Перец	0.7	26	0.99	0.3	6.03	170108	peppers, sweet, red, raw
+95	Стручковая фасоль	0.85	35	1.89	0.28	7.88	169141	beans, snap, green, cooked, boiled, drained, without salt
+96	Зелёная фасоль	0.85	35	1.89	0.28	7.88	169141	beans, snap, green, cooked, boiled, drained, without salt
+97	Еринги	0.75	33	3.31	0.41	6.09	168580	mushrooms, oyster, raw
+98	Шиитаке	0.77	56	1.56	0.22	14.39	170097	mushrooms, shiitake, cooked, with salt
+99	Эноки	0.65	37	2.66	0.29	7.81	169382	mushrooms, enoki, raw
+100	Вешенки	0.74	33	3.31	0.41	6.09	168580	mushrooms, oyster, raw
+101	Шампиньоны	0.78	28	2.17	0.47	5.29	169252	mushrooms, white, cooked, boiled, drained, without salt
+102	Овощной салат	0.61	17	1.23	0.3	3.29	169247	lettuce, cos or romaine, raw

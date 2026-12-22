@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/{kind}/{id} {
+      function owner() {
+        return request.auth != null && request.auth.uid == uid
+          && kind in ['meals', 'photos', 'telemetry', 'reviews'];
+      }
+      allow read, delete: if owner();
+      allow create, update: if owner() && request.resource.data.time is int
+        && (kind != 'photos' || (request.resource.data.jpeg is bytes
+        && request.resource.data.jpeg.size() <= 204800));
+    }
+  }
+}

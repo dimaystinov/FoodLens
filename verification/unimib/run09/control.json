@@ -1,0 +1,49 @@
+{
+  "count": 24,
+  "adapted": 0,
+  "before": {
+    "tp": 40,
+    "fp": 11,
+    "fn": 36,
+    "precision": 0.7843137254901961,
+    "recall": 0.5263157894736842,
+    "f1": 0.6299212598425197,
+    "miou": 0.320766460651101
+  },
+  "after": {
+    "tp": 40,
+    "fp": 11,
+    "fn": 36,
+    "precision": 0.7843137254901961,
+    "recall": 0.5263157894736842,
+    "f1": 0.6299212598425197,
+    "miou": 0.320766460651101
+  },
+  "sha256": "8ffe343d4d96e2b8ced10c9bd5df8471528c497bdd338683d5b329c9c8520799",
+  "rows":[
+    {"file": "00004464", "reference": [82, 84, 93], "routed": false, "before": [], "after": []},
+    {"file": "00004510", "reference": [8, 10, 32, 37], "routed": false, "before": [8, 32], "after": [8, 32]},
+    {"file": "00004666", "reference": [40, 48, 66, 73], "routed": false, "before": [46, 66, 73], "after": [46, 66, 73]},
+    {"file": "00004707", "reference": [47, 58, 73], "routed": false, "before": [], "after": []},
+    {"file": "00004855", "reference": [48, 52, 66, 85], "routed": false, "before": [52, 66, 85], "after": [52, 66, 85]},
+    {"file": "00004908", "reference": [47, 84, 95], "routed": false, "before": [48, 84, 95], "after": [48, 84, 95]},
+    {"file": "00005034", "reference": [73, 82, 93], "routed": false, "before": [30, 82, 93], "after": [30, 82, 93]},
+    {"file": "00005169", "reference": [47, 84], "routed": false, "before": [46, 84], "after": [46, 84]},
+    {"file": "00005197", "reference": [52, 58], "routed": false, "before": [52, 58], "after": [52, 58]},
+    {"file": "00005343", "reference": [46, 58, 87], "routed": false, "before": [46, 87], "after": [46, 87]},
+    {"file": "00005381", "reference": [46, 70, 84, 94], "routed": false, "before": [46, 84], "after": [46, 84]},
+    {"file": "00005419", "reference": [46, 52, 73, 89], "routed": false, "before": [48, 73, 89], "after": [48, 73, 89]},
+    {"file": "00005431", "reference": [8, 46, 66, 73, 82], "routed": false, "before": [8, 36, 66, 82], "after": [8, 36, 66, 82]},
+    {"file": "00005587", "reference": [48, 65, 95], "routed": false, "before": [48, 65, 95], "after": [48, 65, 95]},
+    {"file": "00005632", "reference": [21, 48, 59], "routed": false, "before": [48, 59], "after": [48, 59]},
+    {"file": "00005791", "reference": [18, 48, 70], "routed": false, "before": [48], "after": [48]},
+    {"file": "00005815", "reference": [5, 24], "routed": false, "before": [5], "after": [5]},
+    {"file": "00005961", "reference": [51, 84], "routed": false, "before": [84], "after": [84]},
+    {"file": "00006071", "reference": [8, 84, 85, 87], "routed": false, "before": [8, 84, 87, 89], "after": [8, 84, 87, 89]},
+    {"file": "00006111", "reference": [11, 14, 31], "routed": false, "before": [14, 31], "after": [14, 31]},
+    {"file": "00006273", "reference": [52, 73, 82, 84, 88], "routed": false, "before": [8, 73, 82, 84], "after": [8, 73, 82, 84]},
+    {"file": "00006887", "reference": [68, 82, 87], "routed": false, "before": [70, 87], "after": [70, 87]},
+    {"file": "00006924", "reference": [14, 38], "routed": false, "before": [36], "after": [36]},
+    {"file": "00007025", "reference": [14, 34], "routed": false, "before": [12], "after": [12]}
+  ]
+}
