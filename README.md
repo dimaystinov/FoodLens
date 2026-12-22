@@ -6,9 +6,18 @@ FoodLens распознаёт еду по камере или фотографи
 
 ## Несколько тарелок в одном кадре
 
-| Весь кадр | Выбрана тарелка № 2 | Камера на Pixel |
-|:---:|:---:|:---:|
-| [![Пицца на первой тарелке и паста на второй](doc/media/two-plates.jpg)](doc/media/two-plates.jpg) | [![Выбрана паста, оценка порции 259 г и 409 ккал](doc/media/selected-plate.jpg)](doc/media/selected-plate.jpg) | [![Камера отметила салат на тарелке, хлеб и пирог рядом](doc/media/foodlens-camera.jpg)](doc/media/foodlens-camera.jpg) |
+<table>
+  <tr>
+    <th width="33%">Весь кадр</th>
+    <th width="34%">Выбрана тарелка № 2</th>
+    <th width="33%">Камера на Pixel</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="doc/media/two-plates.jpg"><img width="245" src="doc/media/two-plates.jpg" alt="Пицца на первой тарелке и паста на второй"></a></td>
+    <td align="center"><a href="doc/media/selected-plate.jpg"><img width="245" src="doc/media/selected-plate.jpg" alt="Выбрана паста, оценка порции 259 г и 409 ккал"></a></td>
+    <td align="center"><a href="doc/media/foodlens-camera.jpg"><img width="245" src="doc/media/foodlens-camera.jpg" alt="Камера отметила салат на тарелке, хлеб и пирог рядом"></a></td>
+  </tr>
+</table>
 
 Зелёный круг показывает, для какой тарелки рассчитаны вес и КБЖУ. В списке видны и продукты за её пределами. На третьем снимке показана персональная сборка с облачным дневником.
 
