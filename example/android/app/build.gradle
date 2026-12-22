@@ -1,0 +1,41 @@
+plugins {
+    id "com.android.application"
+    // The Flutter Gradle Plugin must be applied after the Android Gradle plugin.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+
+android {
+    namespace "studio.foodlens"
+    compileSdk 36
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    defaultConfig {
+        applicationId "io.github.dimaystinov.foodlens"
+        minSdk 28
+        targetSdk 36
+        versionCode 43
+        versionName "0.10.0"
+        ndk { abiFilters.clear(); abiFilters "arm64-v8a" }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+}
+
+flutter { source "../.." }
+
+dependencies {
+    implementation 'androidx.credentials:credentials:1.3.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.3.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+    implementation 'com.google.ai.edge.litert:litert:1.4.0'
+    implementation 'com.google.ai.edge.litert:litert-gpu:1.4.0'
+    implementation "com.microsoft.onnxruntime:onnxruntime-android:1.22.0"
+}

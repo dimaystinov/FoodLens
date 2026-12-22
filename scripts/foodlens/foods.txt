@@ -1,0 +1,102 @@
+Конфеты|1.1|candies, hard
+Яичный тарт|1.7|pie, egg custard
+Картофель фри|0.85|fast foods, potato, french fried
+Шоколад|0.92|candies, milk chocolate$
+Печенье|0.54|cookies, chocolate chip, commercially prepared, regular
+Попкорн|0.14|snacks, popcorn, air-popped
+Пудинг|2|puddings, vanilla, ready
+Мороженое|1.55|ice creams, vanilla$
+Сыр|1|cheese, cheddar .includes
+Торт|1.42|cake, chocolate, commercially prepared
+Вино|4|alcoholic beverage, wine, table, red$
+Молочный коктейль|4|milk shakes, thick vanilla
+Кофе|4|beverages, coffee, brewed.*tap water
+Сок|4|orange juice, raw
+Молоко|4|milk, whole, 3.25%.*vitamin d
+Чай|4|beverages, tea, black, brewed
+Миндаль|0.72|nuts, almonds$
+Красная фасоль|1.35|beans, kidney, red, mature seeds, cooked, boiled, without salt
+Кешью|0.68|nuts, cashew nuts, raw
+Сушёная клюква|0.54|cranberries, dried, sweetened
+Соя|1.25|soybeans, mature seeds, cooked, boiled, with salt
+Грецкий орех|0.65|nuts, walnuts, english
+Арахис|0.69|peanuts, all types, raw
+Яйцо|0.95|egg, whole, cooked, fried
+Яблоко|1.6|apples, raw, with skin
+Финики|1.1|dates, medjool
+Абрикос|1.74|apricots, raw
+Авокадо|1.32|avocados, raw, all commercial
+Банан|1.83|bananas, raw
+Клубника|1.44|strawberries, raw
+Вишня|1.15|cherries, sour, red, raw
+Черника|0.95|blueberries, raw
+Малина|0.92|raspberries, raw
+Манго|1.5|mangos, raw
+Оливки|1.2|olives, ripe, canned
+Персик|1.55|peaches, yellow, raw
+Лимон|0.74|lemons, raw, without peel
+Груша|1.68|pears, raw
+Инжир|1.45|figs, raw
+Ананас|1.35|pineapple, raw, all
+Виноград|1.4|grapes, red or green
+Киви|1.15|kiwifruit, green, raw
+Дыня|1.66|melons, cantaloupe, raw|melons, cantaloupe
+Апельсин|1.64|oranges, raw, all
+Арбуз|1.9|watermelon, raw
+Стейк|1.72|beef,.*top sirloin.*steak.*lean and fat.*cooked, grilled
+Свинина|1.55|pork, fresh, loin.*chops.*lean and fat.*cooked, broiled
+Курица|1.65|chicken, broilers or fryers, breast, meat only, cooked, roasted
+Колбаски|1.62|pork sausage.*cooked
+Жареное мясо|1.48|chicken, broilers or fryers, breast, meat and skin, cooked, fried, batter
+Баранина|1.56|lamb, leg.*lean and fat.*cooked, roasted
+Томатный соус|0.35|sauce, pasta, spaghetti
+Краб|0.88|crustaceans, crab, blue, cooked
+Рыба|1.59|fish, salmon, atlantic, farmed, cooked
+Моллюски|0.9|mollusks, mussel, blue, cooked
+Креветки|1.05|crustaceans, shrimp,.*cooked, moist heat
+Суп|2.8|soup, chicken noodle, canned.*water
+Хлеб|0.43|bread, white, commercially prepared
+Кукуруза|1.25|corn, sweet, yellow, cooked, boiled, drained, without salt
+Бургер|2.4|fast foods, hamburger.*single.*plain
+Пицца|1.1|pizza, cheese topping, regular crust
+Булочка|1.05|rolls, dinner, plain
+Пельмени|1.52|wonton|dumpling|ravioli, meat
+Паста|1.29|pasta, cooked, unenriched, without
+Лапша|1.21|noodles, egg, cooked
+Рис|1.45|rice, white, long-grain, regular, cooked
+Пирог|1.54|pie, apple, commercially
+Тофу|1.53|tofu, raw, firm
+Баклажан|1.1|eggplant, cooked, boiled.*without
+Картофель|1.55|potatoes, boiled, cooked without skin, flesh, without salt
+Чеснок|0.63|garlic, raw
+Цветная капуста|1.08|cauliflower, cooked, boiled, drained, without
+Помидор|1.05|tomatoes, red, ripe, raw, year round
+Ламинария|0.72|seaweed, kelp, raw
+Водоросли|0.48|seaweed, wakame, raw
+Зелёный лук|0.32|onions, spring or scallions
+Листовая зелень|0.48|cabbage, chinese .*raw
+Имбирь|0.64|ginger root, raw
+Бамия|0.98|okra, raw
+Салат листовой|0.26|lettuce, green leaf, raw
+Тыква|1.36|pumpkin, cooked, boiled, drained, without
+Огурец|0.78|cucumber, with peel, raw
+Дайкон|0.86|radishes, oriental, raw
+Морковь|1.01|carrots, cooked, boiled, drained, without
+Спаржа|0.83|asparagus, cooked, boiled, drained
+Побеги бамбука|0.92|bamboo shoots, raw
+Брокколи|1.03|broccoli, cooked, boiled, drained, without
+Сельдерей|0.63|celery, raw
+Кинза|0.1|coriander .*leaves, raw
+Горошек в стручках|0.7|peas, edible-podded, raw
+Капуста|0.59|cabbage, raw
+Ростки бобов|0.51|mung beans, mature seeds, sprouted, raw
+Лук|0.62|onions, raw
+Перец|0.7|peppers, sweet, red, raw
+Стручковая фасоль|0.85|beans, snap, green, cooked, boiled, drained, without
+Зелёная фасоль|0.85|beans, snap, green, cooked, boiled, drained, without
+Еринги|0.75|mushrooms, oyster, raw
+Шиитаке|0.77|mushrooms, shiitake, cooked
+Эноки|0.65|mushrooms, enoki, raw
+Вешенки|0.74|mushrooms, oyster, raw
+Шампиньоны|0.78|mushrooms, white, cooked, boiled, drained, without
+Овощной салат|0.61|lettuce, cos or romaine, raw
